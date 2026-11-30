@@ -6,17 +6,23 @@
     <title>Document</title>
     <style>
         .box{
-            height: 100px;
-            width: 100px;
+            height: 150px;
+            width: 150px;
             background-color: brown;
             transition: 3s;
-            transition-delay: 1s;
             transition-property: width;
+            /* transition-timing-function: ease; */
+            /* transition-timing-function: linear; */
+            /* transition-timing-function: ease-in; */
+            /* transition-timing-function: ease-out; */
+            /* transition-timing-function: ease-out; */
+            transition-timing-function: ease-in-out;
+            border-color:1px solid aqua;
         }
         .box:hover{
-            background-color: chartreuse;
+            background-color: rgb(63, 117, 8);
             border-radius: 50%;
-            width: 200px;
+            width: 400px;
         }
     </style>
 </head>
