@@ -9,8 +9,8 @@
             height: 200px;
             width: 200px;
             background-color: brown;
-            border-radius: 20%;
-            animation-name: bounce;
+            border-radius: 50%;
+            animation-name: scale;
             animation-duration: 2s;
             animation-iteration-count: infinite;
             box-shadow: 2px 2px 5px gray;
@@ -52,13 +52,14 @@
             transform:translateX(300px)
             
         } */
-        @keyframes bounce{
+        /* @keyframes bounce{
             0%{
                 transform:translateY(0px)
 
             }
             50%{
-                transform:translateY(10px)
+                transform:translateY(20px)
+                
 
             }
             100%{
@@ -66,12 +67,31 @@
 
             }
 
+        } */
+        @keyframes scale{
+            0%{
+                transform:scale(1)
+
+            }
+            50%{
+                transform:scale(1.2)
+                
+
+            }
+            100%{
+                transform:scale(1)
+
+            }
+
         }
     </style>
 </head>
 <body>
-    <div class="box">
+    <center>
 
-    </div>
+        <div class="box">
+            
+        </div>
+    </center>
 </body>
 </html>
