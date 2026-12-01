@@ -9,12 +9,13 @@
             height: 200px;
             width: 200px;
             background-color: brown;
-            border-radius: 50%;
-            animation-name: colorchange;
-            animation-duration: 3s;
+            border-radius: 20%;
+            animation-name: bounce;
+            animation-duration: 2s;
             animation-iteration-count: infinite;
+            box-shadow: 2px 2px 5px gray;
         }
-        @keyframes colorchange {
+        /* @keyframes colorchange {
         0%{
             background-color: green;
         }
@@ -23,8 +24,49 @@
         }
         100%{
             background-color: bisque;
+        } */
+        /* @keyframes move {
+        0%{
+            background-color: green;
+
         }
-    }
+        50%{
+            background-color: aqua;
+            transform:translateX(200px)
+        }
+        100%{
+            background-color: bisque;
+            transform:translateX(300px)
+        } */
+        /* @keyframes rotate {
+        0%{
+            background-color: green;
+
+        }
+        50%{
+            background-color: aqua;
+            transform:rotate(40deg)
+        }
+        100%{
+            background-color: bisque;
+            transform:translateX(300px)
+            
+        } */
+        @keyframes bounce{
+            0%{
+                transform:translateY(0px)
+
+            }
+            50%{
+                transform:translateY(10px)
+
+            }
+            100%{
+                transform:translateY(0px)
+
+            }
+
+        }
     </style>
 </head>
 <body>
