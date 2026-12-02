@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(163, 195, 36);
+            /* position: static; */
+            /* position: relative; */
+            position: relative;
+            left: 50px;
+            top: 50px;
+        }
+        .child{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(30, 213, 70);
+            /* position: static; */
+            /* position: relative; */
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <h3>Parent</h3>
+        <div class="child">
+            <h4>child</h4>
+        </div>
+    </div>
+</body>
+</html>
