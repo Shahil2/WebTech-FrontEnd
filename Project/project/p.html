@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        *{
+            margin: 6px;
+        }
         .navbar{
             background-color: black;
             color: aliceblue;
@@ -36,23 +39,36 @@
             border: none;
             border-radius: 8px;
             background-color: deeppink;
+            cursor: pointer; 
+        }
+        .search input:focus{
+            background-color: deeppink;
+            color: black;
         }
         .nav-item{
             font-size: 14px;
             white-space: nowrap;
             color: lightblue;
+            cursor: pointer;
+        }
+        .nav-item:hover{
+            color: deeppink;
         }
         .search{
             flex: 1;
             display: flex;
             height: 40px;
         }
+        img{
+            width: 40px;
+            height: 40px;   
+        }
     </style>
 </head>
 <body style="background-color: rgb(234, 182, 224);">
     <nav class="navbar">
         <div class="logo">
-           ✨ Booking
+          <img src="https://i.pinimg.com/736x/06/0a/0f/060a0f1f0486c7a36f1b5b452fbacab8.jpg"> Booking
         </div>
         <div class="location">
             🪂Deliver to Your <br>
