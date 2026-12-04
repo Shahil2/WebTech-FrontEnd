@@ -14,12 +14,12 @@
             align-items: center;
             padding: 0 20px;
             gap: 15px;
-            border: 5px solid deeppink;
+            border: 5px solid rgb(138, 11, 11);
             /* justify-content: space-between; */
         }
         .logo{
             font-size: 28px;
-            color: deeppink;
+            color: rgb(118, 19, 19);
             font-weight: bold;
         }
         .search input{
@@ -35,7 +35,7 @@
             font-size: 25px;
             border: none;
             border-radius: 8px;
-            background-color: deeppink;
+            background-color: rgb(155, 29, 29);
             cursor: pointer; 
         }
         .search input:focus{
@@ -49,23 +49,135 @@
             cursor: pointer;
         }
         .nav-item:hover{
-            color: deeppink;
+            color: rgb(126, 20, 20);
         }
         .search{
             flex: 1;
             display: flex;
             height: 40px;
         }
+        body{
+            /* background-image: url("https://i.pinimg.com/1200x/77/0c/fb/770cfb4876395632ea8eef34c086c8ec.jpg"); */
+            /* background-image: url("https://i.pinimg.com/1200x/24/2c/75/242c75dc9f868328bc6ff0f6c9213407.jpg"); */
+            background-image: url("https://i.pinimg.com/736x/d7/a6/61/d7a6613de63fedecf5c67130875f5e24.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+        header{
+            height: 180px;
+            /* background-image: url("https://i.pinimg.com/1200x/27/e4/09/27e409545fc5f8fb21d0abed07d62881.jpg"); */
+            /* background-image: url("https://i.pinimg.com/736x/53/8d/d3/538dd33dad208a593955193643307e40.jpg"); */
+            /* background-image: url("https://i.pinimg.com/736x/3d/d8/52/3dd8524418be5344b120895fc1c14d84.jpg"); */
+            /* background-image: url("https://i.pinimg.com/1200x/fa/cf/f9/facff90fa4bfd724b4f9455424a3db69.jpg"); */
+            background-image: url("https://i.pinimg.com/1200x/1c/81/7a/1c817a1e95c4961043c230ec0b060554.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            margin-top: 20px;
+            border-radius: 20px;
+            border: 5px solid black;
+        }
+        .book-btn{
+            background-color: rgb(121, 9, 9);
+            color: aliceblue;
+            padding: 18px 50px;
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            border-radius: 10px;
+            border: none;
+            transition: .5s;
+        }
+        .book-btn:hover{
+            background-color: brown;
+            color:aliceblue;
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px black;
+        }
+        .card-container{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+            justify-content: space-evenly;
+        }
+
+        .card{
+            width: 220px;
+            height: 250px;
+            background-color: white;
+            overflow: hidden;
+            transition: .5s;
+            border: 3px solid brown;
+
+        }
+        .card:hover{
+            /* transform: translate(-3px);
+            transition: .5s; */
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px black;
+        }
         img{
-            width: 40px;
-            height: 40px;   
+            width: 220px;
+            height: 250px;
+            
+        }
+        footer{
+            background-color: rgba(0, 0, 0, 0.256);
+            color: aliceblue;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+            /* display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px; */
+        }
+        .footer-container{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        /* .footer-box{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        } */
+        .footer-box h3{
+            color: rgb(211, 8, 8);
+        }
+        .footer-box p{
+            color: aqua;
+        }
+        .footer-box p:hover{
+            color: aliceblue;
+            text-decoration: underline;
+
+        }
+        .copyright{
+            color: aliceblue;
+            text-align: center;
+            margin-top: 25px;
+            border-top: 1px solid gray;
+            padding-top: 15px;
         }
     </style>
 </head>
 <body style="background-color: rgb(234, 182, 224);">
     <nav class="navbar">
         <div class="logo">
-          <img src="https://i.pinimg.com/736x/06/0a/0f/060a0f1f0486c7a36f1b5b452fbacab8.jpg"> Booking
+          <!-- <img src="https://i.pinimg.com/736x/06/0a/0f/060a0f1f0486c7a36f1b5b452fbacab8.jpg" height="40px" width="40px" > -->
+           Booking
         </div>
         <div class="location">
             🪂Deliver to Your <br>
@@ -82,5 +194,57 @@
             Log in
         </div>
     </nav>
+    <header>
+        <center>
+            <button class="book-btn">Book Now</button>
+        </center>
+    </header>
+    <section class="card-container">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/ab/70/b9/ab70b9efb7028cd729ceb6b1339f0b29.jpg" >
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/c1/e1/f7/c1e1f7e7dccc90f45e663e83d3862de5.jpg" >
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/74/f6/86/74f6869e776c8fe4cb3c97dc159576bb.jpg" >
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/76/ff/49/76ff4936a10bcbe63d772d9d06256af4.jpg" >
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+        <div class="footer-box">
+            <h3>Booking</h3>
+            <p>Online Booking Platform</p>
+            <p>Book Your fav Item</p>
+        </div>
+        <div class="footer-box">
+            <h3>Ouick Links</h3>
+            <p>Home</p>
+            <p>About</p>
+            <p>Services</p>
+            <p>Contact</p>
+        </div>
+        <div class="footer-box">
+            <h3>Customer Support</h3>
+            <p>Help Center</p>
+            <p>FAQs</p>
+            <p>Privacy Policy</p>
+            <p>Terms & Conditions</p>
+        </div>
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <p>Instagram</p>
+            <p>FaceBook</p>
+            <p>YouTube</p>
+        </div>
+        </div>
+        <div class="copyright">
+            <p>2026 Booking .ALL Right Reserved</p>
+    
+        </div>
+    </footer>
 </body>
 </html>
