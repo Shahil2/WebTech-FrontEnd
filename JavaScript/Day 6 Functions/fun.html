@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of Functions</title>
+</head>
+<body>
+    <script>
+        // 1. Named function: 
+        console.log(add(2, 3));             
+        function add(a, b) {
+            return a + b;
+        }
+
+        // 2. Anonymous function: has no name, often passed directly to another function
+        setTimeout(function () {
+            console.log("Runs after 1 second");
+        }, 1000);
+
+        // 3. Function expression: a function stored in a variable (not usable before this line)
+        const subtract = function (a, b) {
+            return a - b;
+        };
+        console.log(subtract(10, 4));        // 6
+
+        // 4. First-class function: functions are treated like any other value
+        const greet = function () {
+            return "Hello";
+        };
+        const sayHi = greet;                 // assigned to another variable
+        console.log(sayHi());  // Hello Hello 
+
+        // 5. Higher-order function: takes a function as an argument or returns one
+        function calculate(a, b, operation) {    // takes a function
+            return operation(a, b);
+        }
+        console.log(calculate(5, 3, add));       // 8
+
+        function multiplier(x) {                 // returns a function
+            return function (y) {
+                return x * y;
+            };
+        }
+        const triple = multiplier(3);
+        console.log(triple(5));                  // 15
+
+        // Built-in higher-order functions
+        const nums = [1, 2, 3, 4];
+        console.log(nums.map(n => n * 2));           // [2, 4, 6, 8]
+        console.log(nums.filter(n => n % 2 === 0));  // [2, 4]
+        console.log(nums.reduce((sum, n) => sum + n, 0));  // 10
+
+        // 6. Arrow function: shorter syntax
+        const double = n => console.log(n * 2);      // one parameter
+        double(12);                                  // 24
+
+        const multiply = (a, b) => a * b;            // automatic return
+        console.log(multiply(4, 5));                 // 20
+
+        const square = n => {                        // with braces, return is needed
+            return n * n;
+        };
+        console.log(square(6));                      // 36
+
+        // 7. IIFE: runs immediately after it is created
+        (function () {
+            console.log("IIFE executed");
+        })();
+
+        (name => console.log("Hi " + name))("Ravi"); // arrow IIFE with an argument
+    </script>
+</body>
+</html>
